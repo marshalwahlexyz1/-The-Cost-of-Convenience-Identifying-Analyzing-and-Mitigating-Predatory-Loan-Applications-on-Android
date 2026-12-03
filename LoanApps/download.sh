@@ -1,6 +1,8 @@
 #!/bin/bash
 
-APIKEY="REMOVED_ANDROZOO_API_KEY"
+# AndroZoo API key: set it in the environment, never in this file.
+#   export ANDROZOO_API_KEY="..."
+APIKEY="${ANDROZOO_API_KEY:?Set ANDROZOO_API_KEY to your AndroZoo API key}"
 CSV_FILE="found_packages.csv"
 
 download_apk() {
